@@ -1,0 +1,928 @@
+/* =====================================================
+   NOWPLACE
+   ESTILO VISUAL DO MVP
+   ===================================================== */
+
+
+/* =====================================================
+   RESET
+   ===================================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7f5ff 0%,
+            #f5f6fa 45%,
+            #eef5ff 100%
+        );
+
+    color: #2d3436;
+
+    min-height: 100vh;
+}
+
+
+/* =====================================================
+   CABEÇALHO
+   ===================================================== */
+
+.header {
+
+    background: rgba(255, 255, 255, 0.95);
+
+    backdrop-filter: blur(10px);
+
+    padding: 22px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-bottom:
+        1px solid #e8e8f0;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    box-shadow:
+        0 4px 20px
+        rgba(108, 92, 231, 0.06);
+}
+
+
+.header h1 {
+
+    color: #6c5ce7;
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    margin-bottom: 5px;
+}
+
+
+.header p {
+
+    color: #636e72;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   ÁREA PRINCIPAL
+   ===================================================== */
+
+main {
+
+    width: 84%;
+
+    max-width: 1100px;
+
+    margin: 35px auto 60px;
+}
+
+
+/* =====================================================
+   CARD DE CRIAÇÃO
+   ===================================================== */
+
+.card {
+
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(108, 92, 231, 0.10);
+
+    border:
+        1px solid rgba(108, 92, 231, 0.08);
+
+    margin-bottom: 35px;
+}
+
+
+.card h2 {
+
+    font-size: 24px;
+
+    margin-bottom: 8px;
+
+    color: #2d3436;
+}
+
+
+.instruction {
+
+    color: #636e72;
+
+    margin-bottom: 25px;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   CAMPOS
+   ===================================================== */
+
+.form-group {
+
+    margin-bottom: 20px;
+}
+
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+    color: #2d3436;
+}
+
+
+input {
+
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border:
+        1px solid #dddde8;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    background: #fafaff;
+
+    color: #2d3436;
+
+    outline: none;
+
+    transition:
+        border 0.2s,
+        box-shadow 0.2s,
+        background 0.2s;
+}
+
+
+input:focus {
+
+    border-color: #6c5ce7;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(108, 92, 231, 0.10);
+}
+
+
+/* =====================================================
+   ÁREA DA CÂMERA
+   ===================================================== */
+
+.camera-area {
+
+    background: #111827;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    margin-bottom: 20px;
+
+    border:
+        4px solid white;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.15);
+
+    position: relative;
+}
+
+
+video {
+
+    width: 100%;
+
+    max-height: 500px;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* =====================================================
+   PREVIEW
+   ===================================================== */
+
+.preview-area {
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    background: #f7f5ff;
+
+    border-radius: 12px;
+
+    border:
+        1px solid #e9e4ff;
+}
+
+
+.preview-area h3 {
+
+    margin-bottom: 10px;
+
+    color: #6c5ce7;
+
+    font-size: 15px;
+}
+
+
+.preview-area img {
+
+    width: 220px;
+
+    max-width: 100%;
+
+    border-radius: 12px;
+
+    display: block;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.12);
+}
+
+
+/* =====================================================
+   BOTÕES
+   ===================================================== */
+
+.buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+    justify-content: center;
+}
+
+
+button {
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 12px 18px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition:
+        transform 0.15s,
+        box-shadow 0.15s,
+        background 0.2s;
+}
+
+
+button:hover {
+
+    transform: translateY(-1px);
+}
+
+
+button:active {
+
+    transform: translateY(0);
+}
+
+
+.btn-primary {
+
+    background:
+        linear-gradient(
+            135deg,
+            #6c5ce7,
+            #5a4bd1
+        );
+
+    color: white;
+
+    box-shadow:
+        0 5px 15px
+        rgba(108, 92, 231, 0.25);
+}
+
+/* =====================================================
+   BOTÃO DE TIRAR FOTO SOBRE A CÂMERA
+   ===================================================== */
+
+#btnTirarFoto {
+
+    position: fixed;
+
+    bottom: 35px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 9999;
+
+    width: 190px;
+
+    padding: 14px 22px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(108, 92, 231, 0.95);
+
+    color: white;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.30);
+
+    border:
+        3px solid white;
+}
+
+
+#btnTirarFoto:hover {
+
+    transform:
+        translateX(-50%)
+        scale(1.04);
+
+    background:
+        #5a4bd1;
+}
+
+.btn-primary:hover {
+
+    box-shadow:
+        0 8px 20px
+        rgba(108, 92, 231, 0.35);
+}
+
+
+.btn-secondary {
+
+    background: #f0eff7;
+
+    color: #4b466f;
+}
+
+
+.btn-secondary:hover {
+
+    background: #e7e4f5;
+}
+
+
+.btn-success {
+
+    background:
+        linear-gradient(
+            135deg,
+            #00b894,
+            #00a383
+        );
+
+    color: white;
+
+    width: 100%;
+
+    padding: 14px;
+
+    font-size: 15px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 184, 148, 0.20);
+}
+
+
+.btn-success:hover {
+
+    box-shadow:
+        0 8px 20px
+        rgba(0, 184, 148, 0.30);
+}
+
+
+button:disabled {
+
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   LOCALIZAÇÃO
+   ===================================================== */
+
+.location-box {
+
+    background:
+        linear-gradient(
+            135deg,
+            #f7f5ff,
+            #f1f4ff
+        );
+
+    padding: 16px 18px;
+
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    border-left:
+        4px solid #6c5ce7;
+
+    color: #4f4b69;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   FEED
+   ===================================================== */
+
+.feed-section {
+
+    margin-top: 35px;
+}
+
+
+.feed-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+
+.feed-header h2 {
+
+    font-size: 24px;
+
+    color: #2d3436;
+}
+
+
+.feed-header p {
+
+    color: #636e72;
+
+    margin-top: 5px;
+
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   MENSAGEM
+   ===================================================== */
+
+.message {
+
+    background: rgba(255, 255, 255, 0.92);
+
+    padding: 18px 20px;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    color: #636e72;
+
+    margin-bottom: 22px;
+
+    border:
+        1px solid #ececf3;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.04);
+}
+
+
+/* =====================================================
+   GRID DOS POSTS
+   ===================================================== */
+
+.posts-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(330px, 1fr)
+        );
+
+    gap: 25px;
+}
+
+
+/* =====================================================
+   CARD DO NOW
+   ===================================================== */
+
+.post-card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 30px
+        rgba(44, 44, 84, 0.10);
+
+    border:
+        1px solid #eeeeF4;
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+
+.post-card:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 15px 35px
+        rgba(44, 44, 84, 0.14);
+}
+
+
+/* =====================================================
+   FOTOS DO NOW
+   ===================================================== */
+
+.photo-container {
+
+    position: relative;
+
+    width: 100%;
+
+    /*
+       Mantém uma proporção semelhante à foto
+       da câmera e evita cortes.
+    */
+
+    aspect-ratio: 4 / 3;
+
+    overflow: hidden;
+
+    background:
+        #f1f2f6;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* =====================================================
+   FOTO PRINCIPAL
+   ===================================================== */
+
+.photo-main {
+
+    width: 100%;
+
+    height: 100%;
+
+    position: absolute;
+
+    inset: 0;
+
+    /*
+       IMPORTANTE:
+       contain mostra a foto inteira.
+    */
+
+    object-fit: contain;
+
+    background: #f1f2f6;
+
+    transition:
+        opacity 0.2s;
+}
+
+
+/* =====================================================
+   SELFIE SOBREPOSTA
+   ===================================================== */
+
+.photo-small {
+
+    width: 105px;
+
+    height: 135px;
+
+    object-fit: cover;
+
+    position: absolute;
+
+    right: 18px;
+
+    bottom: 18px;
+
+    border:
+        4px solid white;
+
+    border-radius: 14px;
+
+    cursor: grab;
+
+    box-shadow:
+        0 6px 20px
+        rgba(0, 0, 0, 0.30);
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+
+.photo-small:hover {
+
+    transform:
+        scale(1.04);
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.35);
+}
+
+
+.photo-small:active {
+
+    cursor: grabbing;
+
+    transform:
+        scale(1.08);
+}
+
+
+/* =====================================================
+   INFORMAÇÕES DO NOW
+   ===================================================== */
+
+.post-info {
+
+    padding: 20px;
+}
+
+
+.post-user {
+
+    font-weight: 800;
+
+    font-size: 18px;
+
+    margin-bottom: 9px;
+
+    color: #2d3436;
+}
+
+
+.post-address {
+
+    color: #6c5ce7;
+
+    margin-bottom: 10px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    font-weight: 600;
+}
+
+
+.post-caption {
+
+    color: #636e72;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    padding-top: 10px;
+
+    border-top:
+        1px solid #f0f0f5;
+}
+
+
+/* =====================================================
+   INDICAÇÃO VISUAL DO DRAG AND DROP
+   ===================================================== */
+
+.photo-container::after {
+
+    content:
+        "↔ Arraste a selfie para trocar";
+
+    position: absolute;
+
+    left: 15px;
+
+    bottom: 15px;
+
+    background:
+        rgba(0, 0, 0, 0.55);
+
+    color: white;
+
+    padding: 7px 10px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    opacity: 0;
+
+    transition:
+        opacity 0.2s;
+
+    pointer-events: none;
+}
+
+
+.post-card:hover
+.photo-container::after {
+
+    opacity: 1;
+}
+
+
+/* =====================================================
+   ESCONDER ELEMENTOS
+   ===================================================== */
+
+.hidden {
+
+    display: none !important;
+}
+
+
+/* =====================================================
+   RESPONSIVIDADE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .header {
+
+        padding: 18px 5%;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .header h1 {
+
+        font-size: 24px;
+    }
+
+
+    main {
+
+        width: 92%;
+
+        margin-top: 25px;
+    }
+
+
+    .card {
+
+        padding: 20px;
+
+        border-radius: 16px;
+    }
+
+
+    .buttons {
+
+        flex-direction: column;
+    }
+
+
+    .feed-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+
+    .posts-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .photo-small {
+
+        width: 90px;
+
+        height: 115px;
+
+        right: 12px;
+
+        bottom: 12px;
+    }
+
+}
+
+
+/* =====================================================
+   TELAS MUITO PEQUENAS
+   ===================================================== */
+
+@media (max-width: 420px) {
+
+    .photo-container {
+
+        aspect-ratio: 4 / 3;
+    }
+
+
+    .post-info {
+
+        padding: 16px;
+    }
+
+}
+

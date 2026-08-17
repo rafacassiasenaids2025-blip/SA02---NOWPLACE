@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NowPlace</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>📍 NowPlace</h1>
+            <p>Compartilhe onde você está agora.</p>
+        </div>
+
+        <button id="btnNovoNow" class="btn-primary">
+            + Criar meu Now
+        </button>
+    </header>
+
+
+    <main>
+
+        <!-- ÁREA PARA CRIAR O NOW -->
+        <section id="areaCriacao" class="card hidden">
+
+            <h2>Criar meu Now</h2>
+
+            <p class="instruction">
+                Primeiro tire uma foto do ambiente e depois uma selfie.
+            </p>
+
+
+            <!-- NOME -->
+            <div class="form-group">
+                <label for="usuario">Seu nome</label>
+
+                <input
+                    type="text"
+                    id="usuario"
+                    placeholder="Digite seu nome"
+                >
+            </div>
+
+
+            <!-- CÂMERA -->
+            <div class="camera-area">
+
+                <video
+                    id="camera"
+                    autoplay
+                    playsinline
+                ></video>
+
+                <canvas id="canvas" class="hidden"></canvas>
+
+            </div>
+
+
+            <!-- FOTO ATUAL -->
+            <div id="previewArea" class="preview-area hidden">
+
+                <h3 id="tipoFoto"></h3>
+
+                <img
+                    id="previewFoto"
+                    alt="Foto capturada"
+                >
+
+            </div>
+
+
+            <!-- BOTÕES DA CÂMERA -->
+            <div class="buttons">
+
+                <button
+                    id="btnAbrirCamera"
+                    class="btn-primary"
+                >
+                    📷 Abrir câmera
+                </button>
+
+                <button
+                    id="btnTirarFoto"
+                    class="btn-primary hidden"
+                >
+                    📸 Tirar foto
+                </button>
+
+            </div>
+
+
+            <!-- LEGENDA -->
+            <div class="form-group">
+
+                <label for="legenda">
+                    Legenda
+                </label>
+
+                <input
+                    type="text"
+                    id="legenda"
+                    placeholder="O que você está fazendo?"
+                >
+
+            </div>
+
+
+            <!-- LOCALIZAÇÃO -->
+            <div id="localizacao" class="location-box">
+
+                📍 Localização ainda não capturada.
+
+            </div>
+
+
+            <!-- PUBLICAR -->
+            <button
+                id="btnPublicar"
+                class="btn-success hidden"
+            >
+                🚀 Publicar Now
+            </button>
+
+        </section>
+
+
+        <!-- FEED -->
+        <section class="feed-section">
+
+            <div class="feed-header">
+
+                <div>
+
+                    <h2>Nows próximos</h2>
+
+                    <p>
+                        Publicações das últimas 24 horas.
+                    </p>
+
+                </div>
+
+                <button
+                    id="btnAtualizar"
+                    class="btn-secondary"
+                >
+                    🔄 Atualizar
+                </button>
+
+            </div>
+
+
+            <!-- MENSAGEM DO FEED -->
+            <div
+                id="mensagemFeed"
+                class="message"
+            >
+                Verificando acesso ao feed...
+            </div>
+
+
+            <!-- POSTS -->
+            <div
+                id="posts"
+                class="posts-grid"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
